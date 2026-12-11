@@ -1,0 +1,25 @@
+
+<a href="https://wa.me/393339339785?text=Buongiorno%20team%20de%20La%20bottega%20del%20barbiere%2C%20mi%20chiamo%20Subash%20e%20sono%20uno%20sviluppatore%20web.%0AHo%20visto%20la%20vostra%20attivit%C3%A0%20in%20Via%20Gallia%2C%20a%20Roma.%20Cercando%20online%20non%20ho%20trovato%20un%20sito%20web%20tutto%20vostro.%0ARealizzo%20siti%20semplici%20e%20veloci%20per%20barbieri%20e%20parrucchieri%3A%20servizi%20e%20prezzi%2C%20foto%20dei%20lavori%2C%20mappa%20e%20un%20pulsante%20WhatsApp%20per%20prenotare.%20I%20siti%20partono%20da%20%E2%82%AC150%20e%20la%20bozza%20%C3%A8%20gratuita%2C%20quindi%20paga%20solo%20se%20le%20piace.%20Posso%20prepararla%20in%2024-48%20ore%2C%20senza%20impegno.%20Le%20interessa%20vederla%3F%0A(Se%20non%20%C3%A8%20di%20interesse%2C%20mi%20dica%20pure%20e%20non%20la%20disturber%C3%B2%20pi%C3%B9.)" target="_blank">Open in WhatsApp</a> <button onclick="copyMsg(8)">Copy</button>
+<label><input type="checkbox" onchange="mark('393339339785',this.checked)" data-id="393339339785"> Sent</label>
+<pre id="m8">Buongiorno team de La bottega del barbiere, mi chiamo Subash e sono uno sviluppatore web.
+Ho visto la vostra attività in Via Gallia, a Roma. Cercando online non ho trovato un sito web tutto vostro.
+Realizzo siti semplici e veloci per barbieri e parrucchieri: servizi e prezzi, foto dei lavori, mappa e un pulsante WhatsApp per prenotare. I siti partono da €150 e la bozza è gratuita, quindi paga solo se le piace. Posso prepararla in 24-48 ore, senza impegno. Le interessa vederla?
+(Se non è di interesse, mi dica pure e non la disturberò più.)</pre></div>
+<script>
+var KEY='outreach_sent_hkit2', CAP=15, sent={};
+try{sent=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+function today(){return new Date().toISOString().slice(0,10)}
+function refresh(){
+  var n=0, boxes=document.querySelectorAll('input[data-id]');
+  boxes.forEach(function(c,i){
+    var d=sent[c.dataset.id]; c.checked=!!d; if(d===today())n++;
+    document.getElementById('c'+i).style.opacity=d?0.5:1;
+  });
+  document.getElementById('n').textContent=n;
+  if(n>=CAP)alert('Daily cap reached. Stop for today to protect your number.');
+}
+function mark(id,on){ if(on)sent[id]=today(); else delete sent[id];
+  try{localStorage.setItem(KEY,JSON.stringify(sent))}catch(e){} refresh(); }
+function copyMsg(i){navigator.clipboard.writeText(document.getElementById('m'+i).textContent)}
+refresh();
+</script>

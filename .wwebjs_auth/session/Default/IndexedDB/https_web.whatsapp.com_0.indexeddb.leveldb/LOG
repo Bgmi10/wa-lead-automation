@@ -1,0 +1,46 @@
+2026/12/07-00:36:16.194 3b0 Reusing MANIFEST C:\Users\Administrator\Desktop\projects\jaswith-dental-care\wa-demo\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/07-00:36:16.207 3b0 Recovering log #1207
+2026/12/07-00:36:16.221 3b0 Reusing old log C:\Users\Administrator\Desktop\projects\jaswith-dental-care\wa-demo\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/001207.log 
+2026/12/07-00:49:37.255 3b0 Level-0 table #1226: started
+2026/12/07-00:49:37.315 3b0 Level-0 table #1226: 1193588 bytes OK
+2026/12/07-00:49:37.370 3b0 Delete type=0 #1207
+2026/12/07-00:49:41.434 2ee8 Compacting 1@0 + 0@1 files
+2026/12/07-00:49:41.497 2ee8 Generated table #1227@0: 23624 keys, 451042 bytes
+2026/12/07-00:49:41.523 2ee8 Generated table #1228@0: 1337 keys, 92775 bytes
+2026/12/07-00:49:41.523 2ee8 Compacted 1@0 + 0@1 files => 543817 bytes
+2026/12/07-00:49:41.548 2ee8 compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/12/07-00:49:41.549 2ee8 Delete type=2 #1226
+2026/12/07-00:50:41.880 3b0 Compacting 1@1 + 10@2 files
+2026/12/07-00:50:41.954 3b0 Generated table #1229@1: 2154 keys, 2116716 bytes
+2026/12/07-00:50:42.022 3b0 Generated table #1230@1: 1367 keys, 2118060 bytes
+2026/12/07-00:50:42.126 3b0 Generated table #1231@1: 70596 keys, 2213093 bytes
+2026/12/07-00:50:42.273 3b0 Generated table #1232@1: 104963 keys, 2255225 bytes
+2026/12/07-00:50:42.381 3b0 Generated table #1233@1: 104278 keys, 2255590 bytes
+2026/12/07-00:50:42.497 3b0 Generated table #1234@1: 103971 keys, 2253836 bytes
+2026/12/07-00:50:42.593 3b0 Generated table #1235@1: 104576 keys, 2255519 bytes
+2026/12/07-00:50:42.695 3b0 Generated table #1236@1: 104398 keys, 2254327 bytes
+2026/12/07-00:50:42.794 3b0 Generated table #1237@1: 54761 keys, 2224963 bytes
+2026/12/07-00:50:42.874 3b0 Generated table #1238@1: 34039 keys, 1618305 bytes
+2026/12/07-00:50:42.874 3b0 Compacted 1@1 + 10@2 files => 21565634 bytes
+2026/12/07-00:50:42.908 3b0 compacted to: files[ 0 1 17 0 0 0 0 ]
+2026/12/07-00:50:42.909 3b0 Delete type=2 #1211
+2026/12/07-00:50:42.909 3b0 Delete type=2 #1212
+2026/12/07-00:50:42.909 3b0 Delete type=2 #1213
+2026/12/07-00:50:42.909 3b0 Delete type=2 #1214
+2026/12/07-00:50:42.909 3b0 Delete type=2 #1215
+2026/12/07-00:50:42.909 3b0 Delete type=2 #1216
+2026/12/07-00:50:42.909 3b0 Delete type=2 #1217
+2026/12/07-00:50:42.909 3b0 Delete type=2 #1218
+2026/12/07-00:50:42.909 3b0 Delete type=2 #1219
+2026/12/07-00:50:42.909 3b0 Delete type=2 #1220
+2026/12/07-00:50:42.909 3b0 Delete type=2 #1227
+2026/12/07-00:51:11.196 3b0 Compacting 1@1 + 3@2 files
+2026/12/07-00:51:11.251 3b0 Generated table #1239@1: 1819 keys, 2143849 bytes
+2026/12/07-00:51:11.339 3b0 Generated table #1240@1: 21707 keys, 2226155 bytes
+2026/12/07-00:51:11.416 3b0 Generated table #1241@1: 19014 keys, 1510387 bytes
+2026/12/07-00:51:11.416 3b0 Compacted 1@1 + 3@2 files => 5880391 bytes
+2026/12/07-00:51:11.446 3b0 compacted to: files[ 0 0 17 0 0 0 0 ]
+2026/12/07-00:51:11.448 3b0 Delete type=2 #1221
+2026/12/07-00:51:11.448 3b0 Delete type=2 #1222
+2026/12/07-00:51:11.449 3b0 Delete type=2 #1223
+2026/12/07-00:51:11.449 3b0 Delete type=2 #1228

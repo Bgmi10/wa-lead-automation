@@ -1,0 +1,407 @@
+[
+  {
+    "name": "Dr. Nanda Dental Clinic",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "918754503505",
+    "social": false,
+    "tier": "HIGH",
+    "score": 66
+  },
+  {
+    "name": "Guna's dental care",
+    "area": "Mudichur",
+    "kind": "dental clinic",
+    "phone": "916382699038",
+    "social": false,
+    "tier": "HIGH",
+    "score": 65
+  },
+  {
+    "name": "Medavakkam Chennai Dental Centre",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "919381770890",
+    "social": false,
+    "tier": "HIGH",
+    "score": 64
+  },
+  {
+    "name": "Kumar's Dental Care",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "917010385692",
+    "social": true,
+    "tier": "HIGH",
+    "score": 64
+  },
+  {
+    "name": "The Dental Hub Family Dental Hospital",
+    "area": "Chennai",
+    "kind": "dental clinic",
+    "phone": "918056138826",
+    "social": false,
+    "tier": "HIGH",
+    "score": 63
+  },
+  {
+    "name": "The Dental point",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "917904833627",
+    "social": false,
+    "tier": "HIGH",
+    "score": 63
+  },
+  {
+    "name": "M&M Dental Clinic",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "919514374156",
+    "social": false,
+    "tier": "HIGH",
+    "score": 63
+  },
+  {
+    "name": "Dr Saranya Dental Clinic",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "918220714060",
+    "social": false,
+    "tier": "HIGH",
+    "score": 62
+  },
+  {
+    "name": "Family Dentistry",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "919840354529",
+    "social": true,
+    "tier": "HIGH",
+    "score": 62
+  },
+  {
+    "name": "Jeyam Dental Care",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "918925239204",
+    "social": false,
+    "tier": "HIGH",
+    "score": 62
+  },
+  {
+    "name": "Kanishka Dental Care and Clinic Perungalathur",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "919790930093",
+    "social": false,
+    "tier": "HIGH",
+    "score": 62
+  },
+  {
+    "name": "Adi Dental Care",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "917373132520",
+    "social": false,
+    "tier": "HIGH",
+    "score": 61
+  },
+  {
+    "name": "Tooth Time Dental Studio",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "919710434350",
+    "social": false,
+    "tier": "HIGH",
+    "score": 61
+  },
+  {
+    "name": "Dr. Jala's Dentistry",
+    "area": "Kundrathur",
+    "kind": "dental clinic",
+    "phone": "919087086688",
+    "social": true,
+    "tier": "HIGH",
+    "score": 61
+  },
+  {
+    "name": "Hasya Dental and Facial Aesthetic Clinic",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "919342855099",
+    "social": false,
+    "tier": "HIGH",
+    "score": 60
+  },
+  {
+    "name": "Dental 360° Care",
+    "area": "Kundrathur",
+    "kind": "dental clinic",
+    "phone": "919940174296",
+    "social": false,
+    "tier": "HIGH",
+    "score": 60
+  },
+  {
+    "name": "Recure Dental Care",
+    "area": "Kundrathur",
+    "kind": "dental clinic",
+    "phone": "918778412978",
+    "social": false,
+    "tier": "HIGH",
+    "score": 60
+  },
+  {
+    "name": "Yash Dent",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "917358766487",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 59
+  },
+  {
+    "name": "Lakshmi Dental Clinic",
+    "area": "Chennai",
+    "kind": "dental clinic",
+    "phone": "919444179183",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 59
+  },
+  {
+    "name": "Ann's Dental Care",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "919840588335",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 59
+  },
+  {
+    "name": "Ezhil Multi Speciality Dental Clinic",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "919884648218",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 59
+  },
+  {
+    "name": "SUBHAM Dental & Face Clinic",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "919487593170",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 59
+  },
+  {
+    "name": "AK Family Dental",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "919940499597",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 58
+  },
+  {
+    "name": "Harya Dental Clinic",
+    "area": "Kundrathur",
+    "kind": "dental clinic",
+    "phone": "917010544791",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 58
+  },
+  {
+    "name": "SS 32 Pearls Dental Clinic",
+    "area": "Chennai",
+    "kind": "dental clinic",
+    "phone": "917708668639",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 58
+  },
+  {
+    "name": "The Face oral and maxillofacial center",
+    "area": "Chennai",
+    "kind": "dental clinic",
+    "phone": "919884491249",
+    "social": true,
+    "tier": "MEDIUM",
+    "score": 58
+  },
+  {
+    "name": "Skin to Smiles",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "917358838174",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 58
+  },
+  {
+    "name": "Shalom dental and cosmetic clinic",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "917305363137",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 58
+  },
+  {
+    "name": "Dr. Sri's Dental clinic",
+    "area": "Kundrathur",
+    "kind": "dental clinic",
+    "phone": "918667390128",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 58
+  },
+  {
+    "name": "Aakash Dental Clinic",
+    "area": "Kundrathur",
+    "kind": "dental clinic",
+    "phone": "919566048833",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 58
+  },
+  {
+    "name": "Aswin Dental care",
+    "area": "Thirumudivakkam",
+    "kind": "dental clinic",
+    "phone": "919790961567",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 57
+  },
+  {
+    "name": "Mirdhula Dental Care",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "917418149531",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 57
+  },
+  {
+    "name": "RK Smile Clinic",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "917200445352",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 57
+  },
+  {
+    "name": "Smile Forever Dental Clinic",
+    "area": "Chennai",
+    "kind": "dental clinic",
+    "phone": "917550148683",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 57
+  },
+  {
+    "name": "Raj",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "919884720023",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 56
+  },
+  {
+    "name": "Inmugizh Dental Clinic",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "917598670948",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 56
+  },
+  {
+    "name": "Alham Dental Care",
+    "area": "Kundrathur",
+    "kind": "dental clinic",
+    "phone": "918682853988",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 56
+  },
+  {
+    "name": "Sri Seshadri Clinic",
+    "area": "Tambaram",
+    "kind": "dental clinic",
+    "phone": "919791012569",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 55
+  },
+  {
+    "name": "Smile 32 Multispeciality Dental Clinic",
+    "area": "Thirumudivakkam",
+    "kind": "dental clinic",
+    "phone": "918122663268",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 55
+  },
+  {
+    "name": "Eden Dental Clinic",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "916385593881",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 52
+  },
+  {
+    "name": "Bharathi dental clinic and implant center",
+    "area": "Chennai",
+    "kind": "dental clinic",
+    "phone": "919524257297",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 50
+  },
+  {
+    "name": "Dr.V.Prabha's Oral And Dental Healthcare Clinic",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "917715834186",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 48
+  },
+  {
+    "name": "Miracle's Dental Care/Dental Clinic",
+    "area": "Medavakkam",
+    "kind": "dental clinic",
+    "phone": "918754711511",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 44
+  },
+  {
+    "name": "Aayus Dental Care",
+    "area": "Kundrathur",
+    "kind": "dental clinic",
+    "phone": "916381408573",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 44
+  },
+  {
+    "name": "Dr R multi-speciality Dental Clinic",
+    "area": "Chennai",
+    "kind": "dental clinic",
+    "phone": "919500996284",
+    "social": false,
+    "tier": "MEDIUM",
+    "score": 40
+  }
+]

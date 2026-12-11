@@ -1,0 +1,31 @@
+
+<a href="https://wa.me/393534566051?text=Salve%20team%20di%20Focus%20Hair%20Concept%2C%20sono%20Subash%2C%20sviluppatore%20web.%0AHo%20visto%20il%20vostro%20salone%20barbiere-parrucchiere%20a%20Milano.%20Una%20domanda%3A%20i%20nuovi%20clienti%20vi%20trovano%20di%20pi%C3%B9%20tramite%20Google%2C%20Instagram%20o%20passaparola%3F%20Cercando%20online%20non%20ho%20trovato%20un%20sito%20web%20tutto%20vostro.%0APosso%20inviarle%20una%20bozza%20gratuita%20del%20sito%2C%20pronta%20in%2024-48%20ore%20e%20senza%20impegno.%20Le%20interessa%3F" target="_blank">Open in WhatsApp</a> <button onclick="copyMsg(5)">Copy</button>
+<label><input type="checkbox" onchange="mark('393534566051',this.checked)" data-id="393534566051"> Sent</label>
+<pre id="m5">Salve team di Focus Hair Concept, sono Subash, sviluppatore web.
+Ho visto il vostro salone barbiere-parrucchiere a Milano. Una domanda: i nuovi clienti vi trovano di più tramite Google, Instagram o passaparola? Cercando online non ho trovato un sito web tutto vostro.
+Posso inviarle una bozza gratuita del sito, pronta in 24-48 ore e senza impegno. Le interessa?</pre></div>
+<div class="card" id="c6"><h3>Il Matto del Barbiere <small>(itbarber)</small></h3>
+<b>Landline: call +3903621790678</b> <button onclick="copyMsg(6)">Copy</button>
+<label><input type="checkbox" onchange="mark('3903621790678',this.checked)" data-id="3903621790678"> Sent</label>
+<pre id="m6">Buongiorno Il Matto del Barbiere, mi chiamo Subash e sono uno sviluppatore web.
+Ho visto la vostra attività a Desio. Cercando online non ho trovato un sito web tutto vostro.
+Realizzo siti semplici e veloci per barbieri e parrucchieri: servizi e prezzi, foto dei lavori, mappa e un pulsante WhatsApp per prenotare. Posso prepararle gratuitamente una bozza della home page in 24-48 ore, senza impegno. Le interessa vederla?
+(Se non è di interesse, mi dica pure e non la disturberò più.)</pre></div>
+<script>
+var KEY='outreach_sent_hkit', CAP=15, sent={};
+try{sent=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+function today(){return new Date().toISOString().slice(0,10)}
+function refresh(){
+  var n=0, boxes=document.querySelectorAll('input[data-id]');
+  boxes.forEach(function(c,i){
+    var d=sent[c.dataset.id]; c.checked=!!d; if(d===today())n++;
+    document.getElementById('c'+i).style.opacity=d?0.5:1;
+  });
+  document.getElementById('n').textContent=n;
+  if(n>=CAP)alert('Daily cap reached. Stop for today to protect your number.');
+}
+function mark(id,on){ if(on)sent[id]=today(); else delete sent[id];
+  try{localStorage.setItem(KEY,JSON.stringify(sent))}catch(e){} refresh(); }
+function copyMsg(i){navigator.clipboard.writeText(document.getElementById('m'+i).textContent)}
+refresh();
+</script>
